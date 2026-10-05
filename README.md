@@ -42,7 +42,7 @@ Marketing companies run A/B tests to compare two versions of a campaign on diffe
 2. **Exploratory Data Analysis (EDA)** — Descriptive statistics, group distributions
 3. **Conversion Rate Analysis** — Compare conversion rates between `ad` and `psa` groups
 4. **Visualisation** — Bar plots, conversion breakdowns by day and hour using Seaborn, Matplotlib, and Plotly
-5. **Statistical Significance Testing** — Chi-square / proportion z-test to validate results
+5. **Statistical Significance Testing** — Shapiro and Levene checks followed by an independent-samples t-test in the notebook
 
 ---
 
@@ -63,6 +63,11 @@ Marketing companies run A/B tests to compare two versions of a campaign on diffe
 ```
 AB-testing/
 │
+├── Data/
+│   └── marketing_AB.csv                            # Tracked source data
+├── Images/
+│   ├── day.png
+│   └── hour.png
 └── code/
     └── A_B_test_analysis_on_marketing_data.ipynb   # Full analysis notebook
 ```
@@ -80,10 +85,11 @@ pip install pandas numpy matplotlib seaborn plotly scipy
 ### Run the Notebook
 
 ```bash
-jupyter notebook code/A_B_test_analysis_on_marketing_data.ipynb
+cd Data
+jupyter notebook ../code/A_B_test_analysis_on_marketing_data.ipynb
 ```
 
-> **Note:** Place `marketing_AB.csv` in the working directory before running.
+> **Note:** The tracked input file is `Data/marketing_AB.csv`, while the notebook currently calls `pd.read_csv('marketing_AB.csv')`. Launching from `Data/` makes that relative path resolve to the included file without copying it.
 
 ---
 
