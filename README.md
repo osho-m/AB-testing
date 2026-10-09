@@ -91,6 +91,13 @@ jupyter notebook ../code/A_B_test_analysis_on_marketing_data.ipynb
 
 > **Note:** The tracked input file is `Data/marketing_AB.csv`, while the notebook currently calls `pd.read_csv('marketing_AB.csv')`. Launching from `Data/` makes that relative path resolve to the included file without copying it.
 
+### Analysis notes
+
+- [Reproduce the notebook](docs/run-notebook.md)
+- [Statistical-method notes](docs/statistical-method.md)
+- [Metric interpretation](docs/metric-interpretation.md)
+- [Assumptions and caveats](docs/assumptions-and-caveats.md)
+
 ---
 
 ## 🔍 Key Concepts Demonstrated
