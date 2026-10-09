@@ -1,10 +1,10 @@
 # A/B Test Analysis on Marketing Data
 
-A statistical analysis project that evaluates the effectiveness of a **marketing ad campaign** using A/B testing on real-world marketing data. The project determines whether ads drove statistically significant conversions compared to a control group shown a Public Service Announcement (PSA).
+How often did people convert after seeing an ad compared with a public service announcement? This analysis compares the two groups in the marketing dataset.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 Marketing companies run A/B tests to compare two versions of a campaign on different user segments simultaneously. This project answers two core business questions:
 
@@ -13,7 +13,7 @@ Marketing companies run A/B tests to compare two versions of a campaign on diffe
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 **File:** `marketing_AB.csv`  
 **Size:** 588,101 users
@@ -36,7 +36,7 @@ Marketing companies run A/B tests to compare two versions of a campaign on diffe
 
 ---
 
-## 🔬 Analysis Workflow
+## Analysis Workflow
 
 1. **Data Loading & Cleaning** — Load dataset, drop unnecessary index column
 2. **Exploratory Data Analysis (EDA)** — Descriptive statistics, group distributions
@@ -46,7 +46,7 @@ Marketing companies run A/B tests to compare two versions of a campaign on diffe
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python 3.x
 - Pandas
@@ -58,7 +58,7 @@ Marketing companies run A/B tests to compare two versions of a campaign on diffe
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 AB-testing/
@@ -74,7 +74,7 @@ AB-testing/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -100,7 +100,7 @@ jupyter notebook ../code/A_B_test_analysis_on_marketing_data.ipynb
 
 ---
 
-## 🔍 Key Concepts Demonstrated
+## Key Concepts Demonstrated
 
 - **A/B Testing Framework** — Experimental vs control group design
 - **Conversion Rate Analysis** — Measuring campaign effectiveness
@@ -110,13 +110,13 @@ jupyter notebook ../code/A_B_test_analysis_on_marketing_data.ipynb
 
 ---
 
-## 💡 Business Context
+## Business Context
 
 > *"The idea of the dataset is to analyze the groups, find if the ads were successful, how much the company can make from the ads, and if the difference between the groups is statistically significant."*
 
 ---
 
-## 👤 Author
+## Author
 
 **Osho Muralidaran**  
 [LinkedIn](https://www.linkedin.com/in/osho-m) · [GitHub](https://github.com/osho-m)
