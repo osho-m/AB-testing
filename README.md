@@ -6,10 +6,14 @@ How often did people convert after seeing an ad compared with a public service a
 
 ## Project Overview
 
-Marketing companies run A/B tests to compare two versions of a campaign on different user segments simultaneously. This project answers two core business questions:
+The [campaign file](Data/marketing_AB.csv) contains one row per user. Dividing conversions by everyone in each group gives the following results.
 
-1. **Was the ad campaign successful?**
-2. **How much of the conversion success can be attributed to the ads?**
+| Group | Conversions | Users | Conversion rate |
+| --- | ---: | ---: | ---: |
+| Ad | 14,423 | 564,577 | 2.555% |
+| PSA | 420 | 23,524 | 1.785% |
+
+The observed difference is **0.769 percentage points**, calculated before rounding. [Recompute the rates](docs/metric-interpretation.md) to see why the notebook's odds and pie chart give different numbers.
 
 ---
 
@@ -79,17 +83,16 @@ AB-testing/
 ### Prerequisites
 
 ```bash
-pip install pandas numpy matplotlib seaborn plotly scipy
+python -m pip install notebook pandas numpy matplotlib seaborn plotly scipy
 ```
 
 ### Run the Notebook
 
 ```bash
-cd Data
-jupyter notebook ../code/A_B_test_analysis_on_marketing_data.ipynb
+jupyter notebook code/A_B_test_analysis_on_marketing_data.ipynb
 ```
 
-> **Note:** The tracked input file is `Data/marketing_AB.csv`, while the notebook currently calls `pd.read_csv('marketing_AB.csv')`. Launching from `Data/` makes that relative path resolve to the included file without copying it.
+If your kernel starts in `code/`, change the first read to `pd.read_csv('../Data/marketing_AB.csv')`. The [setup guide](docs/run-notebook.md) covers other working directories.
 
 ### Analysis notes
 
